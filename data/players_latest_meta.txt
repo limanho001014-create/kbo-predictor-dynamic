@@ -1,4 +1,4 @@
-last_updated: 2026-12-19 21:59:03
+last_updated: 2026-12-20 22:12:33
 year: 2026
 hitter_count: 364
 pitcher_count: 296
